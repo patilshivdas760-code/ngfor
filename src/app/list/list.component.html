@@ -1,0 +1,263 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of langs" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+<br />
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of items" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br />
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of hobbies" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br />
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of languages" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br />
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of fruits" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of frameworks" class="list-group">
+          {{ l.url }}
+
+          i will study {{ l.name }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of tasks" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of movies" class="list-group">
+          {{ l.title }} - {{ l.rating }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of employees" class="list-group">
+          {{ l.name }} ({{ l.role }})
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of colors" class="list-group">
+          {{ l }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th>sr no</th>
+              <th>name</th>
+              <th>dep</th>
+              <th>email</th>
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of employees2; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ l.name }}</td>
+            <td>{{ l.dept }}</td>
+            <td>{{ l.email }}</td>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of products" class="list-group">
+          {{ l.title }} {{ l.price }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th>sr no</th>
+              <th>title</th>
+              <th>author</th>
+              <th>genration</th>
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of books; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ l.title }}</td>
+            <td>{{ l.author }}</td>
+            <td>{{ l.genre }}</td>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of earnings" class="list-group">
+          {{ l.month }}   {{ l.amount }} 
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of tasks2" class="list-group">
+          {{ l.title}}  {{ l.status }} 
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of courses" class="list-group">
+          {{ l.name}}
+          {{ l.duration}} 
+         </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of contacts" class="list-group">
+          {{ l.name}}
+          {{ l.phone}}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <ul class="list-group-item">
+        <li *ngFor="let l of marks" class="list-group">
+          {{ l.name}}
+          {{ l.marks }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

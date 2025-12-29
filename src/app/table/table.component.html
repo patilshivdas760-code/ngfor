@@ -1,0 +1,1193 @@
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> planetName </th>
+              <th>distanceFromSunKm</th>
+              <th> diameterKm </th>
+              <th>hasRings</th>
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of planets ; let i = index">
+            <td>{{ l.planetName }}</td>
+            <td>{{ l.distanceFromSunKm }}</td>
+            <td>{{ l.diameterKm }}</td>
+            <td>{{ l.hasRings }}</td>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> mountainName </th>
+              <th> heightMeters </th>
+              <th> locationContinent </th>
+              <th>firstAscentYear</th>
+              <th> isVolcano </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of mountains ; let i = index">
+            <td>{{ l.mountainName }}</td>
+            <td>{{ l.heightMeters }}</td>
+            <td>{{ l.locationContinent }}</td>
+            <td>{{ l.firstAscentYear }}</td>
+            <td>{{ l.isVolcano }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> uniName </th>
+              <th> foundedYear </th>
+              <th> countryLocated </th>
+              <th>studentCount</th>
+              <th> isVolcano </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of universities ; let i = index">
+            <td>{{ l.uniName }}</td>
+            <td>{{ l.foundedYear }}</td>
+            <td>{{ l.countryLocated }}</td>
+            <td>{{ l.studentCount }}</td>
+            <td>{{ l.worldRanking }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> species </th>
+              <th> averageWeightKg </th>
+              <th> habitatType </th>
+              <th>studentCount</th>
+              <th> endangeredStatus </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of animals ; let i = index">
+            <td>{{ l.species }}</td>
+            <td>{{ l.averageWeightKg }}</td>
+            <td>{{ l.habitatType }}</td>
+            <td>{{ l.lifespanYears }}</td>
+            <td>{{ l.endangeredStatus }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> appName </th>
+              <th> categoryType </th>
+              <th> downloadsMillion </th>
+              <th>developerCompany</th>
+              <th> subscriptionRequired </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of apps ; let i = index">
+            <td>{{ l.appName }}</td>
+            <td>{{ l.categoryType }}</td>
+            <td>{{ l.downloadsMillion }}</td>
+            <td>{{ l.developerCompany }}</td>
+            <td>{{ l.subscriptionRequired }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> continentLabel </th>
+              <th> surfaceAreaMillionSqKm </th>
+              <th> countriesCount </th>
+              <th> populationBillion </th>
+              <th> largestCountry </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of continents ; let i = index">
+            <td>{{ l.continentLabel }}</td>
+            <td>{{ l.surfaceAreaMillionSqKm }}</td>
+            <td>{{ l.countriesCount }}</td>
+            <td>{{ l.populationBillion }}</td>
+            <td>{{ l.largestCountry }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> dessertName </th>
+              <th> sugarContentGrams </th>
+              <th> servingTemp </th>
+              <th> mainIngredient </th>
+              <th> largestCountry </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of desserts ; let i = index">
+            <td>{{ l.dessertName }}</td>
+            <td>{{ l.sugarContentGrams }}</td>
+            <td>{{ l.servingTemp }}</td>
+            <td>{{ l.mainIngredient }}</td>
+            <td>{{ l.calorieCount }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> oceanTitle </th>
+              <th> avgDepthMeters </th>
+              <th> surfaceAreaMillionSqKm </th>
+              <th> borderingContinents </th>
+              <th> salinityPpt </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of oceans ; let i = index">
+            <td>{{ l.oceanTitle}}</td>
+            <td>{{ l.avgDepthMeters }}</td>
+            <td>{{ l.surfaceAreaMillionSqKm }}</td>
+            <td>{{ l.borderingContinents }}</td>
+            <td>{{ l.salinityPpt }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> gadgetLabel </th>
+              <th> featuresCount </th>
+              <th> batteryLifeHours </th>
+              <th> connectivityType </th>
+              <th> weightGrams </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of gadgets ; let i = index">
+            <td>{{ l.gadgetLabel}}</td>
+            <td>{{ l.featuresCount }}</td>
+            <td>{{ l.batteryLifeHours }}</td>
+            <td>{{ l.connectivityType }}</td>
+            <td>{{ l.weightGrams }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> landmarkLabel </th>
+              <th> heightMeters </th>
+              <th> visitorCountYearMillion  </th>
+              <th> countryLocation </th>
+              <th> constructionYear </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of landmarks ; let i = index">
+            <td>{{ l.landmarkLabel}}</td>
+            <td>{{ l.heightMeters }}</td>
+            <td>{{ l.visitorCountYearMillion }}</td>
+            <td>{{ l.countryLocation }}</td>
+            <td>{{ l.constructionYear }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> vehicleType </th>
+              <th> maxSpeedKph </th>
+              <th> fuelCapacityLiters  </th>
+              <th> wheelCount </th>
+              <th> maxSpeedKph </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of vehiclesModels ; let i = index">
+            <td>{{ l.vehicleType}}</td>
+            <td>{{ l.maxSpeedKph }}</td>
+            <td>{{ l.fuelCapacityLiters }}</td>
+            <td>{{ l.wheelCount }}</td>
+            <td>{{ l.maxSpeedKph }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> professionName </th>
+              <th> avgSalaryUSD </th>
+              <th> yearsOfStudy  </th>
+              <th> riskLevel </th>
+              <th> workEnvironment </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of professions ; let i = index">
+            <td>{{ l.professionName}}</td>
+            <td>{{ l.avgSalaryUSD }}</td>
+            <td>{{ l.yearsOfStudy }}</td>
+            <td>{{ l.riskLevel }}</td>
+            <td>{{ l.workEnvironment }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> beverageTitle </th>
+              <th> caffeineMg </th>
+              <th> servingSizeMl  </th>
+              <th> servedHot </th>
+              <th> sugarContentG </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of beveragesMenu ; let i = index">
+            <td>{{ l.beverageTitle}}</td>
+            <td>{{ l.caffeineMg }}</td>
+            <td>{{ l.servingSizeMl }}</td>
+            <td>{{ l.servedHot }}</td>
+            <td>{{ l.sugarContentG }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> flowerName </th>
+              <th> petalCount </th>
+              <th> fragranceLevel  </th>
+              <th> bloomingSeason </th>
+              <th> stemLengthCm </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of flowers ; let i = index">
+            <td>{{ l.flowerName}}</td>
+            <td>{{ l.petalCount }}</td>
+            <td>{{ l.fragranceLevel }}</td>
+            <td>{{ l.bloomingSeason }}</td>
+            <td>{{ l.stemLengthCm }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> hotelLabel </th>
+              <th> stars </th>
+              <th> totalRooms  </th>
+              <th> poolAvailable </th>
+              <th> cityLoc </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of hotels ; let i = index">
+            <td>{{ l.hotelLabel}}</td>
+            <td>{{ l.stars }}</td>
+            <td>{{ l.totalRooms }}</td>
+            <td>{{ l.poolAvailable }}</td>
+            <td>{{ l.cityLoc }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> islandLabel </th>
+              <th> areaSqKm </th>
+              <th> countryAdmin  </th>
+              <th> inhabited </th>
+              <th> climateType </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of islands ; let i = index">
+            <td>{{ l.islandLabel}}</td>
+            <td>{{ l.areaSqKm }}</td>
+            <td>{{ l.countryAdmin }}</td>
+            <td>{{ l.inhabited }}</td>
+            <td>{{ l.climateType }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> insectName </th>
+              <th> wingspanCm </th>
+              <th> legsCount  </th>
+              <th> lifespanDays </th>
+              <th> canFly </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of insects ; let i = index">
+            <td>{{ l.insectName}}</td>
+            <td>{{ l.wingspanCm }}</td>
+            <td>{{ l.legsCount }}</td>
+            <td>{{ l.lifespanDays }}</td>
+            <td>{{ l.canFly }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> festivalName </th>
+              <th> monthObserved </th>
+              <th> durationDays </th>
+              <th> originCountry </th>
+              <th> outdoorEvent </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of festivals ; let i = index">
+            <td>{{ l.festivalName}}</td>
+            <td>{{ l.monthObserved }}</td>
+            <td>{{ l.durationDays }}</td>
+            <td>{{ l.originCountry }}</td>
+            <td>{{ l.outdoorEvent }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> riverLabel </th>
+              <th> lengthKm </th>
+              <th> flowsThroughCountries </th>
+              <th> avgDepthM </th>
+              <th> deltaExists </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of rivers ; let i = index">
+            <td>{{ l.riverLabel}}</td>
+            <td>{{ l.lengthKm }}</td>
+            <td>{{ l.flowsThroughCountries }}</td>
+            <td>{{ l.avgDepthM}}</td>
+            <td>{{ l.deltaExists }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> spiceName </th>
+              <th> colorHue </th>
+              <th> originRegion </th>
+              <th> pungencyLevel </th>
+              <th> isPowdered </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of spices ; let i = index">
+            <td>{{ l.spiceName}}</td>
+            <td>{{ l.colorHue }}</td>
+            <td>{{ l.originRegion }}</td>
+            <td>{{ l.pungencyLevel}}</td>
+            <td>{{ l.isPowdered }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> toolName </th>
+              <th> weightKg </th>
+              <th> handleMaterial </th>
+              <th> manualTool </th>
+              <th> usageCategory </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of tools ; let i = index">
+            <td>{{ l.toolName}}</td>
+            <td>{{ l.weightKg }}</td>
+            <td>{{ l.handleMaterial }}</td>
+            <td>{{ l.manualTool}}</td>
+            <td>{{ l.usageCategory }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> mineralLabel </th>
+              <th> hardnessMoh </th>
+              <th> crystalSystem </th>
+              <th> isMetallic </th>
+              <th> marketPriceUSDkg </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of minerals ; let i = index">
+            <td>{{ l.mineralLabel}}</td>
+            <td>{{ l.hardnessMoh }}</td>
+            <td>{{ l.crystalSystem }}</td>
+            <td>{{ l.isMetallic}}</td>
+            <td>{{ l.marketPriceUSDkg }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> moonLabel </th>
+              <th> orbitingPlanet </th>
+              <th> diameterKm </th>
+              <th> discoveredYear </th>
+              <th> surfaceMaterial </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of planetsMoons ; let i = index">
+            <td>{{ l.moonLabel}}</td>
+            <td>{{ l.orbitingPlanet }}</td>
+            <td>{{ l.diameterKm }}</td>
+            <td>{{ l.discoveredYear}}</td>
+            <td>{{ l.surfaceMaterial }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> bandLabel </th>
+              <th> originCity </th>
+              <th> formedYear </th>
+              <th> genreStyle </th>
+              <th> albumsCount </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of musicalBands ; let i = index">
+            <td>{{ l.bandLabel}}</td>
+            <td>{{ l.originCity }}</td>
+            <td>{{ l.formedYear }}</td>
+            <td>{{ l.genreStyle}}</td>
+            <td>{{ l.albumsCount }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> metroLabel </th>
+              <th> totalStations </th>
+              <th> trackLengthKm </th>
+              <th> dailyRidershipMillion </th>
+              <th> operatingSince </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of citiesMetro ; let i = index">
+            <td>{{ l.metroLabel}}</td>
+            <td>{{ l.totalStations }}</td>
+            <td>{{ l.trackLengthKm }}</td>
+            <td>{{ l.dailyRidershipMillion}}</td>
+            <td>{{ l.operatingSince}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> discoveredBy </th>
+              <th> discoveryLabel </th>
+              <th> yearMade </th>
+              <th> fieldArea </th>
+              <th> impactLevel </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of sciDiscoveries ; let i = index">
+            <td>{{ l.discoveredBy}}</td>
+            <td>{{ l.discoveryLabel }}</td>
+            <td>{{ l.yearMade }}</td>
+            <td>{{ l.fieldArea}}</td>
+            <td>{{ l.impactLevel}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> parkLabel </th>
+              <th> countryLocated </th>
+              <th> establishedYear </th>
+              <th> areaSqKm </th>
+              <th> annualVisitorsMillion </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of nationalParks ; let i = index">
+            <td>{{ l.parkLabel}}</td>
+            <td>{{ l.countryLocated }}</td>
+            <td>{{ l.establishedYear }}</td>
+            <td>{{ l.areaSqKm}}</td>
+            <td>{{ l.annualVisitorsMillion}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> paintingTitle </th>
+              <th> countryLocated </th>
+              <th> yearCreated </th>
+              <th> artistName </th>
+              <th> currentLocation </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of artPaintings ; let i = index">
+            <td>{{ l.paintingTitle}}</td>
+            <td>{{ l.artistName }}</td>
+            <td>{{ l.yearCreated }}</td>
+            <td>{{ l.artistName}}</td>
+            <td>{{ l.currentLocation}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> paintingTitle </th>
+              <th> countryLocated </th>
+              <th> yearCreated </th>
+              <th> artistName </th>
+              <th> currentLocation </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of historicalBattles ; let i = index">
+            <td>{{ l.battleName}}</td>
+            <td>{{ l.battleYear }}</td>
+            <td>{{ l.mainCombatants }}</td>
+            <td>{{ l.outcome}}</td>
+            <td>{{ l.casualtiesApprox}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> awardTitle </th>
+              <th> categoryGiven </th>
+              <th> established </th>
+              <th> awardCountry </th>
+              <th> frequencyYears </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of awards ; let i = index">
+            <td>{{ l.awardTitle}}</td>
+            <td>{{ l.categoryGiven }}</td>
+            <td>{{ l.established }}</td>
+            <td>{{ l.awardCountry}}</td>
+            <td>{{ l.frequencyYears}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> bridgeLabel </th>
+              <th> lengthMeters </th>
+              <th> countryLocated </th>
+              <th> builtYear </th>
+              <th>  materialMain </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of bridges ; let i = index">
+            <td>{{ l.bridgeLabel}}</td>
+            <td>{{ l.lengthMeters }}</td>
+            <td>{{ l.countryLocated }}</td>
+            <td>{{ l.builtYear}}</td>
+            <td>{{ l.materialMain }}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> metroLabel </th>
+              <th> totalStations </th>
+              <th> trackLengthKm </th>
+              <th> dailyRidershipMillion </th>
+              <th> operatingSince </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of spaceTelescopes ; let i = index">
+            <td>{{ l.telescopeName}}</td>
+            <td>{{ l.launchYear }}</td>
+            <td>{{ l.primaryMirrorM }}</td>
+            <td>{{ l.operatorAgency}}</td>
+            <td>{{ l.missionStatus}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> discoveredBy </th>
+              <th> discoveryLabel </th>
+              <th> yearMade </th>
+              <th> fieldArea </th>
+              <th> impactLevel </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of fashionBrands ; let i = index">
+            <td>{{ l.brandLabel}}</td>
+            <td>{{ l.foundedYear }}</td>
+            <td>{{ l.foundedYear }}</td>
+            <td>{{ l.originCountry}}</td>
+            <td>{{ l.productType}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> parkLabel </th>
+              <th> countryLocated </th>
+              <th> establishedYear </th>
+              <th> areaSqKm </th>
+              <th> annualVisitorsMillion </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of musicalInstrumentsPro ; let i = index">
+            <td>{{ l.categoryFamily}}</td>
+            <td>{{ l.instrumentName }}</td>
+            <td>{{ l.instrumentName }}</td>
+            <td>{{ l.originCentury}}</td>
+            <td>{{ l.rangeOctaves}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> paintingTitle </th>
+              <th> countryLocated </th>
+              <th> yearCreated </th>
+              <th> artistName </th>
+              <th> currentLocation </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of webBrowsers ; let i = index">
+            <td>{{ l.browserName}}</td>
+            <td>{{l.developerOrg}}</td>
+            <td>{{ l.engineUsed}}</td>
+            <td>{{ l.firstReleaseYear}}</td>
+            <td>{{ l.platformSupport}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> paintingTitle </th>
+              <th> countryLocated </th>
+              <th> yearCreated </th>
+              <th> artistName </th>
+              <th> currentLocation </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of airlines ; let i = index">
+            <td>{{ l.airlineName}}</td>
+            <td>{{ l.allianceMember }}</td>
+            <td>{{ l.fleetSize }}</td>
+            <td>{{ l.foundedYear}}</td>
+            <td>{{ l.hubAirport}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th> heightMeters </th>
+              <th> lastEruptionYear </th>
+              <th> volcanoLabel </th>
+              <th> locationIsland </th>
+              <th> volcanoType </th>
+
+            </tr>
+          </thead>
+          <tbody *ngFor="let l of volcanoes ; let i = index">
+            <td>{{ l.heightMeters}}</td>
+            <td>{{ l.lastEruptionYear }}</td>
+            <td>{{ l.volcanoLabel }}</td>
+            <td>{{ l.locationIsland}}</td>
+            <td>{{ l.volcanoType}}</td>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
